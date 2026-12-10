@@ -1,0 +1,21 @@
+{
+  "name": "par-card",
+  "version": "1.0.0",
+  "description": "Your golf rounds: scorecards hole by hole, scoring average, handicap trend, putts, fairways, greens and course history. Your own Par Card data; connect with a one-time code from the Par Card app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/parcard",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "par-card"
+  ]
+}

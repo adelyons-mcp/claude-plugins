@@ -1,0 +1,21 @@
+{
+  "name": "canning-times",
+  "version": "1.0.0",
+  "description": "USDA/NCHFP-tested home-canning times and pressures for 255 foods, adjusted for your altitude. Free, no sign-in. By Adelyons (Canning Tracker & Pantry Log).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/canningtimes",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "home-canning",
+    "food-preservation",
+    "usda"
+  ]
+}

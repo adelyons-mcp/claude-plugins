@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plyometricai": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/plyometricai/mcp"
+    }
+  }
+}

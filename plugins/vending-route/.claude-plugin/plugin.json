@@ -1,0 +1,21 @@
+{
+  "name": "vending-route",
+  "version": "1.0.0",
+  "description": "Ask about your vending route: sales by machine, location or product, low and empty coils, last visits, routes and commissions owed. Your own Vending Route data; connect with a one-time code from the Vending Route app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/vendingroute",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "vending-route"
+  ]
+}

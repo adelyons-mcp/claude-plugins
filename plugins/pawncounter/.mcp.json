@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pawncounter": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/pawncounter/mcp"
+    }
+  }
+}

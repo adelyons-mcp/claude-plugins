@@ -1,0 +1,21 @@
+{
+  "name": "cold-plunge-journal",
+  "version": "1.0.0",
+  "description": "Ask about your cold plunges: sessions, water temperature and duration trends, streaks and personal bests. Your own Cold Plunge Journal data; connect with a one-time code from the Cold Plunge Journal app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/kelvin",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "cold-plunge-journal"
+  ]
+}

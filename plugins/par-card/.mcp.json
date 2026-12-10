@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "parcard": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/parcard/mcp"
+    }
+  }
+}

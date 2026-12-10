@@ -1,0 +1,21 @@
+{
+  "name": "ashbook",
+  "version": "1.0.0",
+  "description": "Ask what's in your humidors, what's low or at its peak, how the climate has held, and what you rated best. Your own Ashbook data; connect with a one-time code from the Ashbook app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/ashbook",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "ashbook"
+  ]
+}

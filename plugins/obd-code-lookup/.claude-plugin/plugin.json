@@ -1,0 +1,21 @@
+{
+  "name": "obd-code-lookup",
+  "version": "1.0.0",
+  "description": "Look up a check engine light code: meaning, severity, causes and step-by-step checks. Free, no sign-in. By Adelyons (Check Engine 3D).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/obdcodes",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "obd2",
+    "check-engine-light",
+    "car-diagnostics"
+  ]
+}

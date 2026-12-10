@@ -1,0 +1,21 @@
+{
+  "name": "canning-tracker-and-pantry-log",
+  "version": "1.0.0",
+  "description": "Ask what's on your canning shelf, what to eat first, and what you put up this season. Your own Canning Tracker & Pantry Log data; connect with a one-time code from the Canning Tracker & Pantry Log app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/putby",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "canning-tracker-and-pantry-log"
+  ]
+}

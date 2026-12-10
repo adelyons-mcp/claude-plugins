@@ -1,0 +1,21 @@
+{
+  "name": "plyometricai",
+  "version": "1.0.0",
+  "description": "Ask about your vertical jump: measured jumps, your trend and PR, your training plan and log. Your own PlyoMetricAI data; connect with a one-time code from the PlyoMetricAI app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/plyometricai",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "plyometricai"
+  ]
+}

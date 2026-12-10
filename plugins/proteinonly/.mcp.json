@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proteinonly": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/proteinonly/mcp"
+    }
+  }
+}

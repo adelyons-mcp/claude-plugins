@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "canningtimes": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/canningtimes/mcp"
+    }
+  }
+}

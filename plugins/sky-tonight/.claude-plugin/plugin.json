@@ -1,0 +1,21 @@
+{
+  "name": "sky-tonight",
+  "version": "1.0.0",
+  "description": "What's in the night sky tonight from anywhere: planets, Moon phase, sunset, bright stars. Free, no sign-in. By Adelyons (Star Map & Telescope Camera).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/skytonight",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "astronomy",
+    "stargazing",
+    "night-sky"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "body-recomposition-tracker",
+  "version": "1.0.0",
+  "description": "Your weight and body trackers, custom metrics, food diary, workouts, meal plans and logging streaks. Your own Body Recomposition Tracker data; connect with a one-time code from the Body Recomposition Tracker app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/strivly",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "body-recomposition-tracker"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "shot-form-lab",
+  "version": "1.0.0",
+  "description": "Ask about your basketball shot form: which fundamentals improved or slipped, trends, sessions. Your own Shot Form Lab data; connect with a one-time code from the Shot Form Lab app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/shotformlab",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "shot-form-lab"
+  ]
+}

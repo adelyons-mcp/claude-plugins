@@ -1,0 +1,21 @@
+{
+  "name": "bookstore-counter",
+  "version": "1.0.0",
+  "description": "Ask about your bookstore: what sold, slow and dead stock, what to reorder, sections, vendors and returns due. Your own Bookstore Counter data; connect with a one-time code from the Bookstore Counter app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/bookstorecounter",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "bookstore-counter"
+  ]
+}

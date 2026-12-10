@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ashbook": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/ashbook/mcp"
+    }
+  }
+}

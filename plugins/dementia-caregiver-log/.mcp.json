@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anchorly": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/anchorly/mcp"
+    }
+  }
+}

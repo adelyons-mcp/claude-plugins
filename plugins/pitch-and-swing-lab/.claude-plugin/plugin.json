@@ -1,0 +1,21 @@
+{
+  "name": "pitch-and-swing-lab",
+  "version": "1.0.0",
+  "description": "Ask about your swings and throws: bat and arm speed trends, personal bests, sessions and what to work on. Your own Pitch And Swing Lab data; connect with a one-time code from the Pitch And Swing Lab app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/pitchandswing",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "pitch-and-swing-lab"
+  ]
+}

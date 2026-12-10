@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pitchandswing": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/pitchandswing/mcp"
+    }
+  }
+}

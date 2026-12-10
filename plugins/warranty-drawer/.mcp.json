@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "warrantydrawer": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/warrantydrawer/mcp"
+    }
+  }
+}

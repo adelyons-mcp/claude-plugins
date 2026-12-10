@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bookstorecounter": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/bookstorecounter/mcp"
+    }
+  }
+}

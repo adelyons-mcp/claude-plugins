@@ -1,0 +1,21 @@
+{
+  "name": "proteinonly",
+  "version": "1.0.0",
+  "description": "Ask how much protein you've had today or this week, your streak, averages and best protein sources. Your own ProteinOnly data; connect with a one-time code from the ProteinOnly app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/proteinonly",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "proteinonly"
+  ]
+}

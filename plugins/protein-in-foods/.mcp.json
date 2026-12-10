@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proteinfoods": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/proteinfoods/mcp"
+    }
+  }
+}

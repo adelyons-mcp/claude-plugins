@@ -1,0 +1,21 @@
+{
+  "name": "volley-velocity",
+  "version": "1.0.0",
+  "description": "Your measured spikes: ball speed, Power Score, personal records, best sessions and your team's board. Your own Volley Velocity data; connect with a one-time code from the Volley Velocity app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/volleyvelocity",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "volley-velocity"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "warranty-drawer",
+  "version": "1.0.0",
+  "description": "Ask which warranties end soon, what you own by category or brand, serial numbers and possible recalls. Your own Warranty Drawer data; connect with a one-time code from the Warranty Drawer app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/warrantydrawer",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "warranty-drawer"
+  ]
+}

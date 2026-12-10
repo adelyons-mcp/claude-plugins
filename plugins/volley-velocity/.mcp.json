@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "volleyvelocity": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/volleyvelocity/mcp"
+    }
+  }
+}

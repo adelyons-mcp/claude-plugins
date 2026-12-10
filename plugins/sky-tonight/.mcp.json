@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "skytonight": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/skytonight/mcp"
+    }
+  }
+}

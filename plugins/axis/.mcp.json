@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "axis": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/axis/mcp"
+    }
+  }
+}

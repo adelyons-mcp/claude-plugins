@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "baseballtracker": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/baseballtracker/mcp"
+    }
+  }
+}

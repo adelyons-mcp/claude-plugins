@@ -274,6 +274,28 @@
       "category": "productivity"
     },
     {
+      "name": "card-grade-binder",
+      "source": "./plugins/card-grade-binder",
+      "description": "Ask about your card binders: what they're worth, set completion, movers, raw cards worth grading. Your own Card Grade Binder data; connect with a one-time code from the Card Grade Binder app. By Adelyons.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adelyons Software LLC",
+        "email": "dev@adelyons.com",
+        "url": "https://adelyons.com/"
+      },
+      "homepage": "https://mcp.adelyons.com/cardgradebinder",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "remote-mcp",
+        "ai-assistant",
+        "oauth",
+        "card-grade-binder"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "beekeeping-hive-journal",
       "source": "./plugins/beekeeping-hive-journal",
       "description": "Ask about your hives, inspections, mite counts, treatments and honey harvests. Your own Beekeeping Hive Journal data; connect with a one-time code from the Beekeeping Hive Journal app. By Adelyons.",

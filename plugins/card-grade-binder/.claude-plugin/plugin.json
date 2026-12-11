@@ -1,0 +1,21 @@
+{
+  "name": "card-grade-binder",
+  "version": "1.0.0",
+  "description": "Ask about your card binders: what they're worth, set completion, movers, raw cards worth grading. Your own Card Grade Binder data; connect with a one-time code from the Card Grade Binder app. By Adelyons.",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/cardgradebinder",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "ai-assistant",
+    "oauth",
+    "card-grade-binder"
+  ]
+}

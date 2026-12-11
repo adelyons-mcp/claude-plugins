@@ -12,7 +12,9 @@ Adelyons app with a one-time code from the app.
 | Plugin | What it does |
 |---|---|
 | `canning-times` | USDA/NCHFP-tested home-canning times and pressures for 255 foods, adjusted for your altitude. Free, no sign-in. By Adelyons (Canning Tracker & Pantry Log). |
+| `card-centering-calculator` | Trading card centering vs PSA, BGS, CGC, SGC and TAG limits: what grade 58/42 allows, with sources. Free, no sign-in. By Adelyons (Card Grade Binder). |
 | `gold-silver-melt-value` | Scrap melt value of gold, silver, platinum and palladium by karat/fineness, weight and spot price. Free, no sign-in. By Adelyons (PawnCounter). |
+| `rock-mineral-facts` | Rock and mineral facts, the kitchen-table test that tells two look-alikes apart, and handling safety. Free, no sign-in. By Adelyons (Rock Cabinet: Rock Identifier). |
 | `obd-code-lookup` | Look up a check engine light code: meaning, severity, causes and step-by-step checks. Free, no sign-in. By Adelyons (Check Engine 3D). |
 | `protein-in-foods` | Protein and fiber grams in everyday foods, scaled to your serving, and top protein sources. Free, no sign-in. By Adelyons (Protein Only: Protein Tracker). |
 | `sky-tonight` | What's in the night sky tonight from anywhere: planets, Moon phase, sunset, bright stars. Free, no sign-in. By Adelyons (Star Map & Telescope Camera). |

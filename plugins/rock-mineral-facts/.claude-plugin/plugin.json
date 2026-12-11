@@ -1,0 +1,21 @@
+{
+  "name": "rock-mineral-facts",
+  "version": "1.0.0",
+  "description": "Rock and mineral facts, the kitchen-table test that tells two look-alikes apart, and handling safety. Free, no sign-in. By Adelyons (Rock Cabinet: Rock Identifier).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/mineralfacts",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "geology",
+    "minerals",
+    "rockhounding"
+  ]
+}

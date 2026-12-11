@@ -32,6 +32,28 @@
       "category": "productivity"
     },
     {
+      "name": "card-centering-calculator",
+      "source": "./plugins/card-centering-calculator",
+      "description": "Trading card centering vs PSA, BGS, CGC, SGC and TAG limits: what grade 58/42 allows, with sources. Free, no sign-in. By Adelyons (Card Grade Binder).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adelyons Software LLC",
+        "email": "dev@adelyons.com",
+        "url": "https://adelyons.com/"
+      },
+      "homepage": "https://mcp.adelyons.com/cardcentering",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "remote-mcp",
+        "trading-cards",
+        "card-grading",
+        "psa"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "gold-silver-melt-value",
       "source": "./plugins/gold-silver-melt-value",
       "description": "Scrap melt value of gold, silver, platinum and palladium by karat/fineness, weight and spot price. Free, no sign-in. By Adelyons (PawnCounter).",
@@ -50,6 +72,28 @@
         "gold",
         "silver",
         "precious-metals"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "rock-mineral-facts",
+      "source": "./plugins/rock-mineral-facts",
+      "description": "Rock and mineral facts, the kitchen-table test that tells two look-alikes apart, and handling safety. Free, no sign-in. By Adelyons (Rock Cabinet: Rock Identifier).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adelyons Software LLC",
+        "email": "dev@adelyons.com",
+        "url": "https://adelyons.com/"
+      },
+      "homepage": "https://mcp.adelyons.com/mineralfacts",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "remote-mcp",
+        "geology",
+        "minerals",
+        "rockhounding"
       ],
       "category": "productivity"
     },

@@ -1,0 +1,21 @@
+{
+  "name": "emf-reading-explainer",
+  "version": "1.0.0",
+  "description": "What caused that EMF, sound, vibration, pressure or light spike: ranked ordinary causes, and what a phone can't measure. Free, no sign-in. By Adelyons (Haunt Log).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/emfexplainer",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "emf-meter",
+    "ghost-hunting",
+    "sensors"
+  ]
+}

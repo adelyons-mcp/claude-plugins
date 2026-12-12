@@ -54,6 +54,28 @@
       "category": "productivity"
     },
     {
+      "name": "emf-reading-explainer",
+      "source": "./plugins/emf-reading-explainer",
+      "description": "What caused that EMF, sound, vibration, pressure or light spike: ranked ordinary causes, and what a phone can't measure. Free, no sign-in. By Adelyons (Haunt Log).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adelyons Software LLC",
+        "email": "dev@adelyons.com",
+        "url": "https://adelyons.com/"
+      },
+      "homepage": "https://mcp.adelyons.com/emfexplainer",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "remote-mcp",
+        "emf-meter",
+        "ghost-hunting",
+        "sensors"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "card-trick-finder",
       "source": "./plugins/card-trick-finder",
       "description": "Card tricks to learn by level, props, minutes and audience, from a 52-card course: what each looks like. Free, no sign-in. By Adelyons (Magic Mirror: Card Tricks).",

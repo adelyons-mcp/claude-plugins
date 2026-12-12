@@ -1,0 +1,21 @@
+{
+  "name": "card-trick-finder",
+  "version": "1.0.0",
+  "description": "Card tricks to learn by level, props, minutes and audience, from a 52-card course: what each looks like. Free, no sign-in. By Adelyons (Magic Mirror: Card Tricks).",
+  "author": {
+    "name": "Adelyons Software LLC",
+    "email": "dev@adelyons.com",
+    "url": "https://adelyons.com/"
+  },
+  "homepage": "https://mcp.adelyons.com/magicmirror",
+  "repository": "https://github.com/adelyons-mcp/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "magic-tricks",
+    "card-tricks",
+    "learn-magic"
+  ]
+}

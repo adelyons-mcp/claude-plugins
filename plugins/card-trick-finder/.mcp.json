@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "magicmirror": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/magicmirror/mcp"
+    }
+  }
+}

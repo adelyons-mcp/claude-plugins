@@ -54,6 +54,28 @@
       "category": "productivity"
     },
     {
+      "name": "card-trick-finder",
+      "source": "./plugins/card-trick-finder",
+      "description": "Card tricks to learn by level, props, minutes and audience, from a 52-card course: what each looks like. Free, no sign-in. By Adelyons (Magic Mirror: Card Tricks).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adelyons Software LLC",
+        "email": "dev@adelyons.com",
+        "url": "https://adelyons.com/"
+      },
+      "homepage": "https://mcp.adelyons.com/magicmirror",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "remote-mcp",
+        "magic-tricks",
+        "card-tricks",
+        "learn-magic"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "gold-silver-melt-value",
       "source": "./plugins/gold-silver-melt-value",
       "description": "Scrap melt value of gold, silver, platinum and palladium by karat/fineness, weight and spot price. Free, no sign-in. By Adelyons (PawnCounter).",
